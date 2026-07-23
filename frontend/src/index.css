@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #eff6ff 0%, #ffffff 45%, #dbeafe 100%);
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
